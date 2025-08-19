@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+        <link rel="stylesheet" href="assets/css/styles.css">
+
+        <!-- =====BOX ICONS===== -->
+        <link href='https://cdn.jsdelivr.net/npm/boxicons@2.0.5/css/boxicons.min.css' rel='stylesheet'>
+
+        <title>Portfolio website complete</title>
+    </head>
+    <body>
+        <!--===== HEADER =====-->
+      <header class="header">
+
+       <div class="logo">
+         <div class="logo-main">
+              <img src="./assets/img/Gemini_Generated_Image_m51b21m51b21m51b-removebg-preview.png" alt="Logo" class="logo-img" />
+          <div  class="y">
+            Sakibur <br>
+      <span class="d">Hasnat</span>
+  </div>
+     <div class="sub">
+    <div class="m"></div>
+    Passionate about learning anything I can get my hands on
+  </div>
+         </div>
+       </div>
+  
+  <div class="nav-controls">
+  <span class="search-toggle" onclick="toggleSearch()">🔍 Search</span>
+  <input type="text" id="searchBox" class="search-box" placeholder="Search sections..." onkeyup="searchSection()" />
+<ul id="sectionList" class="section-list">
+  <li><a href="#home">Home</a></li>
+  <li><a href="#about">About</a></li>
+  <li><a href="#work">Work</a></li>
+  <li><a href="#contact">Contact</a></li>
+</ul>
+
+    <span class="menu-toggle" id="menuToggle">☰ Menu</span>
+  </div>
+</header>
+
+        <main class="l-main">
+            <!--===== HOME =====-->
+      <section class="hero">
+        <div class="hero-overlay"></div>
+  <div class="hero-content">
+    <div class="heo">
+        <h1><span class="home__title-color">SM Shakibur Hasnat</span></h1>
+    <p class="paragraph">
+      I'm passionate researcher with a focused building clean ,<br> responsive and engaging digital experiences
+    </p>
+    </div>
+       
+  <div>
+     <hr class="home-divider" />
+     <div class="home_port">
+       
+       <p>Portfolio</p>
+      <p>This is my portfolio website where you find all the works of mine which <br> show my passion for web engineering.</p>
+    </div>
+  </div>
+  </div>
+</section>
+
+<!-- Menu Overlay -->
+<div class="menu-overlay" id="menuOverlay">
+  <button class="menu-close" id="menuClose">×</button>
+  <div class="menu-content">
+    <ul>
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#work">My-Portfolio</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </div>
+</div>
+
+
+            <!--===== ABOUT =====-->
+            <section class="about section " id="about">
+                <h2 class="section-title">About</h2>
+
+                <div class="about__container bd-grid">
+                    <div class="about__img">
+                        <img src="assets/img/shakib.jpg" alt="">
+                    </div>
+                    
+                    <div>
+                        <h2 class="about__subtitle">I'am SM Shakibur Hasnat</h2>
+                        <p class="about__text">  I’m SM Shakibur Hasnat — an enthusiastic and curious learner with a strong passion for computer science, especially in areas like machine learning, web engineering, and software development.
+I enjoy breaking down complex problems into simple, practical solutions and always strive to improve my skills. I’m very comfortable working with Python, JavaScript, Pygame, Flutter, and AI algorithms.</p>           
+                    </div>                                   
+                </div>
+            </section>
+
+
+<section class="work section" id="work">
+  <div class="work-section">
+    <h2 class="work-title">My Work</h2>
+    <p class="work-intro">
+      Since starting my journey in 2025, I have been pushing innovations in web Engineering and technology into the future.
+    </p>
+  </div>
+ <div class="x">
+      <hr>
+    </div>
+
+  <div class="work__container">
+    <!-- Calculator -->
+    <div class="work__card">
+      <img src="assets/img/photo_6255514142165288501_x.jpg" alt="Calculator Project" />
+      <h3>Calculator</h3>
+      <p><strong>Calculator</strong><br>Developed in 2022, this was my first significant project where I created a simple yet functional calculator application. Utilizing HTML5, CSS3, and JavaScript, I focused on building a user-friendly interface and implementing core arithmetic operations.</p>
+      <a href="https://calculatorp.onrender.com/" class="learn-more">
+        <span class="arrow-icon">➜</span> See Live View
+      </a>
+    </div>
+
+    <!-- Wedding App -->
+    <div class="work__card">
+      <img src="assets/img/21935163_6433982.jpg" alt="Wedding App" />
+      <h3>Wedding Form</h3>
+      <p><strong>Wedding App</strong><br>Currently under development in 2025, this responsive wedding-app showcases my evolving skills in modern web technologies. Built with HTML5, CSS3, and JavaScript, it features dynamic date management, event scheduling, and a sleek, mobile-friendly design.</p>
+      <a href="https://biodata-html-css.onrender.com" class="learn-more">
+        <span class="arrow-icon">➜</span> See Live View
+      </a>
+    </div>
+
+    <!-- Daraz Clone -->
+    <div class="work__card">
+      <img src="assets/img/Screenshot_190.png" alt="Daraz Clone" />
+      <h3>Daraz</h3>
+      <p><strong>Daraz Clone</strong><br>This is a fully responsive e-commerce website inspired by Daraz, offering a seamless shopping experience. It includes features like product browsing, advanced search, user authentication, shopping cart, order management, and admin control panel.</p>
+      <a href="https://darazzz.onrender.com/" class="learn-more">
+        <span class="arrow-icon">➜</span> See Live View
+      </a>
+    </div>
+  </div>
+   <br>
+
+   <div class="w">
+     <div  class="work__card ">
+      <img src="assets/img/Screenshot 2025-08-13 102231.png" />
+      <h3>Matrimony</h3>
+      <p><strong>Matrimony App</strong><br>This is a fully responsive matrimony application where an user can give his/her all information by form. There is admin and user role.</p>
+      <a href="" class="learn-more">
+        <span class="arrow-icon">➜</span> See Live View
+      </a>
+    </div>
+   </div>
+  </div>
+
+
+
+            <!--===== SKILLS =====-->
+            <section class="skills section" id="skills">
+                <h2 class="section-title">Skills</h2>
+
+                <div class="skills__container bd-grid">          
+                    <div>
+                        <h2 class="skills__subtitle">Profesional Skills</h2>
+                        <p class="skills__text">Some important skills of mine.</p>
+                        <div class="skills__data">
+                            <div class="skills__names">
+                                <i class='bx bxl-html5 skills__icon'></i>
+                                <span class="skills__name">Profesional Skills</span>
+                            </div>
+                            <div class="skills__bar skills__html">
+
+                            </div>
+                            <div>
+                                <span class="skills__percentage">95%</span>
+                            </div>
+                        </div>
+                        <div class="skills__data">
+                            <div class="skills__names">
+                                <i class='bx bxl-css3 skills__icon'></i>
+                                <span class="skills__name">CSS3</span>
+                            </div>
+                            <div class="skills__bar skills__css">
+                                
+                            </div>
+                            <div>
+                                <span class="skills__percentage">85%</span>
+                            </div>
+                        </div>
+                        <div class="skills__data">
+                            <div class="skills__names">
+                                <i class='bx bxl-javascript skills__icon' ></i>
+                                <span class="skills__name">JAVASCRIPT</span>
+                            </div>
+                            <div class="skills__bar skills__js">
+                                
+                            </div>
+                            <div>
+                                <span class="skills__percentage">65%</span>
+                            </div>
+                        </div>
+                        <div class="skills__data">
+                            <div class="skills__names">
+                                <i class='bx bxs-paint skills__icon'></i>
+                                <span class="skills__name">Machine Learning</span>
+                            </div>
+                            <div class="skills__bar skills__ux">
+                                
+                            </div>
+                            <div>
+                                <span class="skills__percentage">85%</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div>              
+                        <img src="assets/img/work5.jpg" alt="" class="skills__img">
+                    </div>
+                </div>
+            </section>
+
+
+               <section class="portfolio" id="portfolio">
+  <div class="portfolio__overlay">
+    <div class="portfolio__content">
+      <h2 class="portfolio__title">My Portfolio</h2>
+      <p class="portfolio__description">
+        Here are some of the projects I’ve worked on — from dynamic websites to responsive web applications.
+      </p>
+      <!-- You can add project cards or links here -->
+    </div>
+  </div>
+</section>
+
+
+          
+            <section class="contact section" id="contact">
+                <h2 class="section-title">Contact</h2>
+
+                <div class="contact__container bd-grid">
+                    <form action="" class="contact__form">
+                        <input type="text" placeholder="Name" class="contact__input">
+                        <input type="mail" placeholder="Email" class="contact__input">
+                        <textarea name="" id="" cols="0" rows="10" class="contact__input"></textarea>
+                        <input type="button" value="Enviar" class="contact__button button">
+                    </form>
+                </div>
+            </section>
+        </main>
+
+        <section class="related-topics">
+  <div class="related-container">
+    <div class="related-heading">
+      <p class="related-subtitle">In Future</p>
+      <h2 class="related-title">I Work On</h2>
+    </div>
+    <ul class="related-list">
+      <li>Machine Learning</li>
+      <li>AI Engineering</li>
+      <li>Devops</li>
+    </ul>
+  </div>
+</section>
+
+       
+<footer class="custom-footer">
+  <div class="footer-columns">
+    <div class="footer-col">
+      <h4>About Me</h4>
+      <ul>
+        <li><a href="#">My Projects</a></li>
+        <li><a href="#">Tech Stack</a></li>
+        <li><a href="#">Certifications</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Resources</h4>
+      <ul>
+        <li><a href="#">Resume</a></li>
+        <li><a href="#">GitHub Repos</a></li>
+        <li><a href="#">Portfolio</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Contact</h4>
+      <ul>
+        <li><a href="#">Email Me</a></li>
+        <li><a href="#">LinkedIn</a></li>
+        <li><a href="#">Location</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <div class="footer-logo">
+      <img src="assets/img/Gemini_Generated_Image_m51b21m51b21m51b-removebg-preview.png" alt="Hasnat Logo">
+    </div>
+
+    <div class="footer-socials">
+      <a href="#"><i class='bx bxl-instagram'></i></a>
+      <a href="#"><i class='bx bxl-tiktok'></i></a>
+      <a href="#"><i class='bx bxl-linkedin'></i></a>
+      <a href="#"><i class='bx bxl-facebook'></i></a>
+      <a href="#"><i class='bx bxl-youtube'></i></a>
+    </div>
+  </div>
+
+  <p class="footer-copy">© 2025 Hasnat. All rights reserved.</p>
+</footer>
+
+
+
+
+        <!--===== SCROLL REVEAL =====-->
+        <script src="https://unpkg.com/scrollreveal"></script>
+
+        <!--===== MAIN JS =====-->
+        <script src="assets/js/main.js"></script>
+    </body>
+</html>
